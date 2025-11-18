@@ -1,0 +1,457 @@
+:root {
+    --primary-color: #5C5C5C;
+    --accent-color: #FFD700;
+    --dark-color: #1D1D1D;
+    --light-color: #F5F5F5;
+    --white: #FFFFFF;
+    --text-color: #333333;
+    --text-light: #777777;
+    --border-radius: 4px;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white);
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid var(--dark-color);
+    border-radius: var(--border-radius);
+    font-weight: 500;
+    text-decoration: none;
+    transition: var(--transition);
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn--primary {
+    background-color: var(--dark-color);
+    color: var(--white);
+}
+
+.btn--primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn--secondary {
+    background-color: transparent;
+    color: var(--dark-color);
+}
+
+.btn--secondary:hover {
+    background-color: var(--dark-color);
+    color: var(--white);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--white);
+    z-index: 1000;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--light-color);
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 24px;
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav__list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav__link {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: var(--transition);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav__link:hover {
+    color: var(--accent-color);
+}
+
+.hero {
+    position: relative;
+    padding: 150px 0 100px;
+    background-color: var(--light-color);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero__content {
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero__subtitle {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.hero__title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+    color: var(--dark-color);
+    font-weight: 400;
+}
+
+.hero__text {
+    font-size: 16px;
+    margin-bottom: 40px;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+.hero__image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(45deg, #e0e0e0, #f0f0f0);
+    background-image: url('../img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.process {
+    padding: 100px 0;
+    background-color: var(--white);
+}
+
+.process__inner {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.process__title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: var(--dark-color);
+    font-weight: 400;
+}
+
+.process__subtitle {
+    font-size: 18px;
+    color: var(--text-light);
+    margin-bottom: 60px;
+    font-weight: 400;
+}
+
+.process__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.process__item {
+    text-align: center;
+    padding: 0 20px;
+}
+
+.process__icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--light-color);
+    border-radius: 50%;
+}
+
+.process__item-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--dark-color);
+    font-weight: 400;
+}
+
+.process__item-text {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.marble {
+    position: relative;
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.marble__background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.marble__bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.marble__inner {
+    position: relative;
+    z-index: 2;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.marble__content {
+    max-width: 400px;
+}
+
+.marble__title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+    color: #403E3B;
+    font-weight: 400;
+}
+
+.marble__text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    color: #403E3B;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.logo__image {
+    height: 20px;
+    width: auto;
+    vertical-align: middle; /* Это выровняет по вертикали */
+    display: inline-block; /* Это тоже помогает выравниванию */
+}
+
+.testimonials {
+    padding: 100px 0;
+    background-color: var(--dark-color);
+    color: var(--white);
+}
+
+.testimonials__inner {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.testimonials__text {
+    font-size: 24px;
+    font-style: italic;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    color: var(--white);
+}
+
+.testimonials__author {
+    border-left: 2px solid var(--accent-color);
+    padding-left: 20px;
+}
+
+.author__name {
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.author__position {
+    color: #999;
+    font-size: 14px;
+}
+
+.cta {
+    padding: 80px 0;
+    background-color: var(--light-color);
+}
+
+.cta__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta__title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: var(--dark-color);
+    font-weight: 400;
+}
+
+.cta__text {
+    font-size: 16px;
+    color: var(--text-light);
+}
+
+.footer {
+    padding: 50px 0;
+    background-color: var(--dark-color);
+    color: var(--white);
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__info .logo {
+    color: var(--white);
+    margin-bottom: 10px;
+    display: block;
+}
+
+.footer__text {
+    color: #999;
+    font-size: 14px;
+}
+
+.footer__social {
+    display: flex;
+    gap: 20px;
+}
+
+.social__link {
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+    font-size: 14px;
+}
+
+.social__link:hover {
+    color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .header__inner {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav__list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .hero {
+        padding: 120px 0 60px;
+    }
+    
+    .hero__title {
+        font-size: 36px;
+    }
+    
+    .hero__image {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        margin-top: 40px;
+    }
+    
+    .process__list {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .about__inner {
+        height: auto;
+        padding: 60px 0;
+    }
+    
+    .about__image {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        margin-top: 40px;
+    }
+    
+    .cta__inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .footer__inner {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .testimonials__text {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero__title {
+        font-size: 28px;
+    }
+    
+    .process__title,
+    .about__title,
+    .cta__title {
+        font-size: 28px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}
